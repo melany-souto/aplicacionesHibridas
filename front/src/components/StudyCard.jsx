@@ -3,16 +3,6 @@ export default function StudyCard({ study }) {
         <div className="col-6 mb-4">
             <div className="card mb-3 shadow-sm h-100" style={{ maxWidth: "450px" }}>
                 <div className="row g-0">
-                    {/* <div className="col-md-4">
-                        <img
-                            src={`/${study.imagen}`}
-                            className="img-fluid rounded-start p-3"
-                            style={{ maxHeight: "150px" }}
-                            alt={study.especialidad}
-                        />
-                    </div> */}
-
-                    {/* <div className="col-md-8"> */}
                         <div className="card-body">
                             <h5 className="card-title">{study.nombre}</h5>
                             <h6 className="card-subtitle text-muted mb-2">{study.especialidad}</h6>
@@ -30,7 +20,6 @@ export default function StudyCard({ study }) {
                                 Más info
                             </a>
                         </div>
-                    {/* </div> */}
                 </div>
             </div>
         </div>

@@ -1,48 +1,38 @@
+import { Link } from "react-router-dom";
+import StudyCard from "../components/StudyCard";
+import { useStudiesByUser } from "../hooks/useStudiesByUser.jsx";
+import { useUser } from "../contexts/SessionContext.jsx";
 
-// import { useState } from "react";
-// import { Link } from "react-router-dom";
+const StudiesByUser = () => {
+    const user = useUser();
 
-// import StudyCard from "../components/StudyCard";
-// import { useStudies } from '../hooks/useStudies.jsx';
-// import FilterBySpecialities from "../components/FilterBySpecialities.jsx";
+    const userId = user?._id;
 
-// const Studies = () => {
+    const { studiesByUser, loading, error } = useStudiesByUser(userId);
 
-//     const [filter, setFilter] = useState("");
+    if (!userId) return <div>No hay sesión iniciada.</div>;
+    if (loading) return <div>Cargando…</div>;
+    if (error) return <div>{error}</div>;
 
-//     const { studies, error, loading, refresh } = useStudies(filter);
+    return (
+        <div className="container">
+            <h1 className="mb-4">Mis estudios</h1>
 
-//     const handleFilterChange = (value) => {
-//         if (value === "refresh") {
-//             refresh();    
-//         } else {
-//             setFilter(value);  
-//         }
-//     };
+            <Link to="/studies/new" className="btn btn-primary mb-4">
+                <i className="bi bi-plus-circle"></i> Nuevo Estudio
+            </Link>
 
-//     if (loading) return <div>Cargando…</div>;
-//     if (error) return <div>{error}</div>;
+            {studiesByUser.length === 0 ? (
+                <p className="text-muted">Aún no hay estudios</p>
+            ) : (
+                <div className="row">
+                    {studiesByUser.map(study => (
+                        <StudyCard key={study._id} study={study} />
+                    ))}
+                </div>
+            )}
+        </div>
+    );
+};
 
-//     return (
-//         <div className="container">
-//             <h1 className="mb-4">Listado de estudios</h1>
-
-//             <FilterBySpecialities
-//                 selected={filter}
-//                 onChange={handleFilterChange}
-//             />
-
-//             <Link to="/studies/new" className="btn btn-primary mb-4">
-//                 <i className="bi bi-plus-circle"></i> Nuevo Estudio
-//             </Link>
-
-//             <div className="row">
-//                 {studies.map(study => (
-//                     <StudyCard key={study._id} study={study} />
-//                 ))}
-//             </div>
-//         </div>
-//     );
-// };
-
-// export default Studies;
+export default StudiesByUser;

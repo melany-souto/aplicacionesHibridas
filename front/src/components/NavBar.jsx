@@ -4,7 +4,7 @@ import { useSession } from "../contexts/SessionContext";
 export default function NavBar() {
 
   const { user } = useSession();
-  
+
   return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-dark">
       <div className="container-fluid">
@@ -55,9 +55,15 @@ export default function NavBar() {
 
               <ul className="dropdown-menu dropdown-menu-end">
                 <li>
-                  {/* <NavLink className="dropdown-item" to="#">
-                    Mi perfil
-                  </NavLink> */}
+                  {user ? (
+                    <NavLink className="dropdown-item" to={`/studies/users/${user._id}`}>
+                      Mis estudios <i className="fa-solid fa-folder-open"></i>
+                    </NavLink>
+                  ) : (
+                    <NavLink className="dropdown-item" to="/login">
+                      Iniciar sesión <i className="fa-solid fa-arrow-right-to-bracket"></i>
+                    </NavLink>
+                  )}
                 </li>
                 <li>
                   <NavLink className="dropdown-item" to="/logout">

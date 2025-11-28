@@ -8,12 +8,10 @@ export function useStudies(filter = "") {
 
   const fetchStudies = useCallback(() => {
     const normalized = (filter ?? "").toString().trim()
-    console.log("[useStudies] fetchStudies -> filter raw:", filter, "normalized:", normalized)
 
     setLoading(true)
     getStudies(filter)
       .then(data => {
-        console.log("[useStudies] backend returned", Array.isArray(data) ? data.length : data)
         setStudies(data)
       })
       .catch(err => {

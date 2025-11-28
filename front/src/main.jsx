@@ -19,6 +19,7 @@ import CreateStudy from "./pages/createStudy.jsx";
 import EditStudy from "./pages/EditStudy.jsx";
 import MedicalCenterList from "./pages/MedicalCentersList.jsx";
 import CreateMedicalCenter from "./pages/CreateMedicalCenter.jsx";
+import StudiesByUser from "./pages/StudiesByUser.jsx";
 
 const router = createBrowserRouter([
   {
@@ -74,6 +75,14 @@ const router = createBrowserRouter([
         element: (
           <ProtectedRoute>
             <CreateMedicalCenter />
+          </ProtectedRoute>
+        )
+      },
+      {
+        path: "studies/users/:userId",
+        element: (
+          <ProtectedRoute>
+            <StudiesByUser />
           </ProtectedRoute>
         )
       },
