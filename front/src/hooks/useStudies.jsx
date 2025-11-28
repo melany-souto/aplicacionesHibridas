@@ -15,7 +15,6 @@ export function useStudies(filter = "") {
         setStudies(data)
       })
       .catch(err => {
-        console.error("[useStudies] error", err)
         setError(err.message || String(err))
       })
       .finally(() => setLoading(false))

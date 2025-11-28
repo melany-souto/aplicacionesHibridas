@@ -26,14 +26,14 @@ const Studies = () => {
 
     return (
         <div className="container">
-            <h1 className="mb-4">Listado de estudios</h1>
+            <h1 className="mb-4 text-indigo">Listado de estudios</h1>
 
             <FilterBySpecialities
                 selected={filter}
                 onChange={handleFilterChange}
             />
 
-            <Link to="/studies/new" className="btn btn-primary mb-4">
+            <Link to="/studies/new" className="btn btnMisto mb-4">
                 <i className="bi bi-plus-circle"></i> Nuevo Estudio
             </Link>
 

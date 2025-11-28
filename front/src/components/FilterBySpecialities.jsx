@@ -41,7 +41,7 @@ export default function FilterBySpecialities({ selected, onChange }) {
                 </select>
 
                 <button
-                    className="btn btn-outline-primary"
+                    className="btn btnMistoLine"
                     onClick={() => setShowModal(true)}
                 >
                     <i className="bi bi-plus-circle"></i> Agregar especialidad
@@ -55,7 +55,7 @@ export default function FilterBySpecialities({ selected, onChange }) {
                         <div className="modal-content">
 
                             <div className="modal-header">
-                                <h5 className="modal-title">Nueva especialidad</h5>
+                                <h2 className="modal-title text-indigo">Nueva especialidad</h2>
                                 <button className="btn-close" onClick={() => setShowModal(false)}></button>
                             </div>
 
@@ -73,7 +73,7 @@ export default function FilterBySpecialities({ selected, onChange }) {
 
                                 <div className="modal-footer">
                                     <button type="button" className="btn btn-secondary" onClick={() => setShowModal(false)}>Cancelar</button>
-                                    <button type="submit" className="btn btn-primary" disabled={saving}>
+                                    <button type="submit" className="btn btnMisto" disabled={saving}>
                                         {saving ? "Guardando..." : "Guardar"}
                                     </button>
                                 </div>

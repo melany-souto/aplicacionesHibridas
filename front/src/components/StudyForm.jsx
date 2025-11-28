@@ -27,9 +27,9 @@ export default function StudyForm({
                         <div className="card-body">
 
                             {/* Titulo dinámico */}
-                            <h3 className="mb-4 text-center">
+                            <h2 className="mb-4 text-center text-indigo">
                                 {isEdit ? "Editar estudio" : "Nuevo estudio"}
-                            </h3>
+                            </h2>
 
                             {error && (
                                 <div className="alert alert-danger">{error}</div>
@@ -111,7 +111,7 @@ export default function StudyForm({
                                     />
                                 </div>
 
-                                <button className="btn btn-primary w-100" type="submit">
+                                <button className="btn btnMisto fw-bold w-100" type="submit">
                                     {isEdit ? "Guardar cambios" : "Crear estudio"}
                                 </button>
 

@@ -26,7 +26,7 @@ export default function StudyCardDetail({ study }) {
                     <div className="card shadow-sm">
                         <div className="card-body">
 
-                            <h3 className="card-title">{study.nombre}</h3>
+                            <h2 className="card-title text-indigo">{study.nombre}</h2>
                             <h6 className="card-subtitle text-muted mb-3">{study.especialidad?.nombre}</h6>
 
                             <p className="card-text">{study.descripcion}</p>
@@ -37,9 +37,9 @@ export default function StudyCardDetail({ study }) {
                             </ul>
                             <div className="d-flex justify-content-between">
                                 <div>
-                                    <a href={study.archivo} target="_blank" className="btn btn-primary mt-3">
+                                    {/* <a href={study.archivo} target="_blank" className="btn btn-primary mt-3">
                                         Ver archivo
-                                    </a>
+                                    </a> */}
 
                                     <Link to="/studies" className="btn btn-outline-secondary mt-3 ms-2">
                                         Volver

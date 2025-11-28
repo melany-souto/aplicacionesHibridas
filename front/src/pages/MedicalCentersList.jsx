@@ -10,9 +10,9 @@ export default function MedicalCenterList() {
 
     return (
     <div>
-        <h2>Listado de instituciones</h2>
+        <h2 className="text-indigo mb-3">Listado de instituciones</h2>
 
-        <Link to="/medicalCenters/new" className="btn btn-primary mb-4">
+        <Link to="/medicalCenters/new" className="btn btnMisto mb-5">
             <i className="bi bi-plus-circle"></i> Nuevo centro médico
         </Link>
 
@@ -26,7 +26,7 @@ export default function MedicalCenterList() {
                             <div className="col-md-8">
                                 <div className="card-body">
 
-                                    <h5 className="card-title">{medicalCenter.nombre}</h5>
+                                    <h5 className="card-title text-indigo">{medicalCenter.nombre}</h5>
                                     <h6 className="card-subtitle text-muted mb-2">{medicalCenter.ubicacion}</h6>
 
                                     <p className="card-text">{medicalCenter.descripcion}</p>
@@ -41,7 +41,7 @@ export default function MedicalCenterList() {
                                         {medicalCenter.url && (
                                             <li>
                                                 <strong>Web:</strong>{" "}
-                                                <a href={medicalCenter.url} target="_blank">
+                                                <a href={medicalCenter.url} target="_blank" className="text-indigo">
                                                     {medicalCenter.url}
                                                 </a>
                                             </li>

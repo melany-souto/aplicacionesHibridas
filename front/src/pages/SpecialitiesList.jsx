@@ -10,9 +10,9 @@ export default function SpecialityList() {
     return (
         <div className="container mt-4">
             <div className="d-flex justify-content-between align-items-center mb-3">
-                <h1>Listado de especialidades</h1>
+                <h1 className="text-indigo mb-4">Listado de especialidades</h1>
 
-                <Link to="/specialities/new" className="btn btn-primary">
+                <Link to="/specialities/new" className="btn btnMisto">
                     <i className="bi bi-plus-circle"></i> Nueva especialidad
                 </Link>
             </div>
@@ -36,7 +36,6 @@ export default function SpecialityList() {
                             <tr key={speciality._id}>
                                 <td>{index + 1}</td>
 
-                                {/* CAMPO CORRECTO */}
                                 <td>{speciality.nombre}</td>
 
                                 <td style={{ width: "200px" }}>

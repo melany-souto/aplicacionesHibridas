@@ -66,9 +66,15 @@ export default function NavBar() {
                   )}
                 </li>
                 <li>
+                  { user ? (
                   <NavLink className="dropdown-item" to="/logout">
                     Cerrar Sesión <i className="fa-solid fa-right-from-bracket"></i>
+                  </NavLink> 
+                  ) : (
+                  <NavLink className="dropdown-item" to="/register">
+                    Registrarse <i className="fa-solid fa-user-plus"></i>
                   </NavLink>
+                  )}
                 </li>
               </ul>
             </li>

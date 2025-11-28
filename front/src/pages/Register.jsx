@@ -44,12 +44,11 @@ export default function Register() {
                 navigate('/login');
             })
             .catch(err => {
-                // Errores del backend (Yup)
+                {/* Errores del backend (Yup) */}
                 if (err.response?.data?.errors) {
                     setErrors(err.response.data.errors);
                     setError("");
                 } else {
-                    // Error general
                     setError(err.response?.data?.message || "Error en el registro");
                 }
             });
@@ -62,11 +61,11 @@ export default function Register() {
                     <div className="card shadow-sm">
                         <div className="card-body">
 
-                            <h3 className="mb-4 text-center">Registro</h3>
+                            <h3 className="mb-4 text-center text-indigo">Registro</h3>
 
                             <div>
                                 <span>¿Ya tienes cuenta?{" "}
-                                    <Link className="login" to="/login">Inicia sesión</Link>
+                                    <Link className="login text-indigo" to="/login">Inicia sesión</Link>
                                 </span>
                             </div>
 
@@ -120,7 +119,7 @@ export default function Register() {
                                     />
                                 </div>
 
-                                <button className="btn btn-primary w-100" type="submit">
+                                <button className="btn btnMisto fs-5 w-100" type="submit">
                                     Registrarme
                                 </button>
                             </form>

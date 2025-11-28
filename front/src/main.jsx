@@ -5,6 +5,7 @@ import ProtectedRoute from "./components/ProtectedRoutes.jsx"
 
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
+import "./index.css"
 
 import Layout from "./components/Layout.jsx";
 import Home from "./pages/Home.jsx";
@@ -86,20 +87,32 @@ const router = createBrowserRouter([
           </ProtectedRoute>
         )
       },
+      {
+        path: "/login",
+        element: <Login />
+      },
+      {
+        path: "/register",
+        element: <Register />
+      },
+      {
+        path: "/logout",
+        element: <Logout />
+      }
     ]
   },
-  {
-    path: "/login",
-    element: <Login />
-  },
-  {
-    path: "/register",
-    element: <Register />
-  },
-  {
-    path: "/logout",
-    element: <Logout />
-  }
+  // {
+  //   path: "/login",
+  //   element: <Login />
+  // },
+  // {
+  //   path: "/register",
+  //   element: <Register />
+  // },
+  // {
+  //   path: "/logout",
+  //   element: <Logout />
+  // }
 ]);
 
 createRoot(document.getElementById("root")).render(

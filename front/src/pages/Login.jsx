@@ -32,11 +32,11 @@ export default function Login() {
                     <div className="card shadow-sm">
                         <div className="card-body">
 
-                            <h3 className="mb-4 text-center">Iniciar sesión</h3>
+                            <h3 className="mb-4 text-center text-indigo">Iniciar sesión</h3>
 
                             <div>
                                 <span>¿Aún no tienes cuenta?{" "}
-                                    <Link className="register" to="/register">Registrate</Link>
+                                    <Link className="register text-indigo" to="/register">Registrate</Link>
                                 </span>
                             </div>
 
@@ -65,7 +65,7 @@ export default function Login() {
                                     />
                                 </div>
 
-                                <button className="btn btn-primary w-100" type="submit">
+                                <button className="btn btnMisto fs-5 w-100" type="submit">
                                     Entrar
                                 </button>
                             </form>

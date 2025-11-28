@@ -1,4 +1,4 @@
-
+/* 
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
@@ -66,4 +66,29 @@ button:focus-visible {
   button {
     background-color: #f9f9f9;
   }
+} */
+
+
+.btnMisto{
+  background-color: rgb(54, 233, 209)!important; 
+  color: rgb(49, 13, 148)!important;
+  border: none !important;
+}
+
+.btnMistoLine{
+  background-color: transparent !important; 
+  color: rgb(49, 13, 148)!important;
+  border: 2px solid rgb(49, 13, 148) !important;
+}
+
+.card{
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+#navbarNav{
+  border: none
+}
+
+.text-indigo{
+  color: rgb(49, 13, 148)!important;
 }
